@@ -10,6 +10,5 @@ export default async function ProjectPage({ params }: { params: Promise<{slug:st
   const { slug } = await params;
   const project = getProject(slug);
   if (!project) notFound();
-  const next = projects[(projects.findIndex((item)=>item.slug===slug)+1)%projects.length];
-  return <DistinctExperience project={project} next={next} />;
+  return <DistinctExperience project={project} />;
 }
