@@ -4,6 +4,7 @@ import "./distinct.css";
 import "./distinct-2.css";
 import "./distinct-3.css";
 import "./distinct-4.css";
+import "./independent.css";
 
 export const metadata: Metadata = {
   title: { default: "Signalworks | AI Product Lab", template: "%s | Signalworks" },
