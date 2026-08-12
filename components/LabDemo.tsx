@@ -3,9 +3,9 @@
 import { FormEvent, useMemo, useState } from "react";
 import type { Project } from "@/lib/projects";
 
-type Result = { title: string; meta: string; score: number; note: string };
+export type Result = { title: string; meta: string; score: number; note: string };
 
-const resultSets: Record<string, Result[]> = {
+export const resultSets: Record<string, Result[]> = {
   "world-cup-recap": [
     { title:"Final · Argentina 3–3 France", meta:"120' · Lusail Stadium", score:98, note:"A two-goal lead, a late equalizer, and a composed penalty finish defined an all-time final." },
     { title:"Semifinal · Argentina 3–0 Croatia", meta:"Álvarez 39', 69' · Messi 34'", score:91, note:"The press broke Croatia's midfield rhythm before two direct counterattacks settled the tie." },

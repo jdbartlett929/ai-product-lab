@@ -1,5 +1,9 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import "./distinct.css";
+import "./distinct-2.css";
+import "./distinct-3.css";
+import "./distinct-4.css";
 
 export const metadata: Metadata = {
   title: { default: "Signalworks | AI Product Lab", template: "%s | Signalworks" },
