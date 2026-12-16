@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   description: "Fifteen interactive product prototypes exploring applied AI, agents, computer vision, audio, and useful consumer software.",
   authors: [{ name: "Julian Bartlett" }],
   applicationName: "Signalworks AI Product Lab",
+  icons: { icon: "/lab-icon.svg" },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

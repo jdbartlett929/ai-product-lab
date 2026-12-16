@@ -4,7 +4,19 @@ import DistinctExperience from "@/components/DistinctExperience";
 import { getProject, projects } from "@/lib/projects";
 
 export function generateStaticParams() { return projects.map(({slug}) => ({slug})); }
-export async function generateMetadata({ params }: { params: Promise<{slug:string}> }): Promise<Metadata> { const {slug}=await params; const project=getProject(slug); return { title: project?.name ?? "Project" }; }
+const brandedProjects = new Set([
+  "job-search-agent", "github-issue-agent", "personal-mcp-assistant",
+  "interview-coach", "concert-finder",
+]);
+
+export async function generateMetadata({ params }: { params: Promise<{slug:string}> }): Promise<Metadata> {
+  const { slug } = await params;
+  const project = getProject(slug);
+  return {
+    title: project?.name ?? "Project",
+    icons: brandedProjects.has(slug) ? { icon: `/project-icons/${slug}.png` } : undefined,
+  };
+}
 
 export default async function ProjectPage({ params }: { params: Promise<{slug:string}> }) {
   const { slug } = await params;
