@@ -14,7 +14,9 @@ export async function generateMetadata({ params }: { params: Promise<{slug:strin
   const project = getProject(slug);
   return {
     title: project?.name ?? "Project",
-    icons: brandedProjects.has(slug) ? { icon: `/project-icons/${slug}.png` } : undefined,
+    icons: brandedProjects.has(slug)
+      ? { icon: `${process.env.NEXT_PUBLIC_LAB_BASE ?? ""}/project-icons/${slug}.png` }
+      : undefined,
   };
 }
 
